@@ -9,12 +9,19 @@ This batch file starts the Epic Games Launcher Preview with an experimental set 
 
 ## Table of contents
 
+- [Before and after](#before-and-after)
 - [Set the launcher path](#1-set-the-launcher-path)
 - [Start the launcher through the script](#2-start-the-launcher-through-the-script)
 - [Point the desktop shortcut at the script](#3-point-the-desktop-shortcut-at-the-script)
 - [Compatibility and reverting](#compatibility-and-reverting)
 - [Credits](#credits)
 - [License](#license)
+
+## Before and after
+
+This screenshot shows the Epic Games Launcher and its WebView2 processes on my PC. **Native** shows the default launch, and **Debloat** shows the launch through the batch script.
+
+![Epic Games Launcher and WebView2 processes with the default launch on top and the batch script launch below](assets/before-after.png)
 
 ## 1. Set the launcher path
 
