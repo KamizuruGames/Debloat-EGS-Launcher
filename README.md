@@ -2,6 +2,20 @@
 
 This batch file starts the Epic Games Launcher Preview with an experimental set of Microsoft Edge WebView2 flags aimed at reducing RAM and GPU memory usage. The script sets the flags in the launcher's process environment and leaves the installation, games, and Windows settings untouched.
 
+[![KamizuruGames on GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kamizurugames)
+[![KamizuruGames on YouTube](https://img.shields.io/badge/YouTube-B91C1C?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/KamizuruGames)
+[![KamizuruGames on X](https://img.shields.io/badge/X-0F1419?style=for-the-badge&logo=x&logoColor=white)](https://x.com/kamizuru_)
+[![KamizuruGames on Facebook](https://img.shields.io/badge/Facebook-1555BD?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/KamizuruGames)
+
+## Table of contents
+
+- [Set the launcher path](#1-set-the-launcher-path)
+- [Start the launcher through the script](#2-start-the-launcher-through-the-script)
+- [Point the desktop shortcut at the script](#3-point-the-desktop-shortcut-at-the-script)
+- [Compatibility and reverting](#compatibility-and-reverting)
+- [Credits](#credits)
+- [License](#license)
+
 ## 1. Set the launcher path
 
 1. Save [debloat_epic_games_script.bat](debloat_epic_games_script.bat) somewhere you plan to keep it, such as `C:\Tools\EpicGamesLauncher`.
@@ -38,12 +52,7 @@ To revert, exit the launcher and reopen it from the original shortcut. If you ed
 
 ## Credits
 
-Created by **KamizuruGames**.
-
-- [GitHub](https://github.com/kamizurugames)
-- [YouTube](https://www.youtube.com/KamizuruGames)
-- [X](https://x.com/kamizuru_)
-- [Facebook](https://www.facebook.com/KamizuruGames)
+Created by [KamizuruGames](https://github.com/kamizurugames).
 
 ## License
 
