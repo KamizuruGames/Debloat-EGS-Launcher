@@ -1,5 +1,13 @@
 # Epic Games Launcher Debloat for Windows
 
+<p align="center">
+  <b>English</b> ·
+  <a href="docs/README.pt-BR.md">Português (Brasil)</a> ·
+  <a href="docs/README.es.md">Español</a> ·
+  <a href="docs/README.ru.md">Русский</a> ·
+  <a href="docs/README.zh-Hans.md">简体中文</a>
+</p>
+
 This batch file starts the Epic Games Launcher with an experimental set of WebView2 flags aimed at reducing RAM and GPU memory usage. The script sets the flags in the launcher's process environment and leaves the installation, games, and Windows settings untouched.
 
 [![KamizuruGames on GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kamizurugames)
@@ -34,7 +42,7 @@ This screenshot shows the Epic Games Launcher and its WebView2 processes on my P
    ```bat
    set "EPIC_LAUNCHER_PATH=%LOCALAPPDATA%\Epic Games\Launcher\EpicGamesLauncher.exe"
    ```
-	  
+
 6. Now replace it with the new address, example of how it should look.
 
    ```bat
